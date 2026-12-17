@@ -1,1 +1,34 @@
-# anidub-hub
+# AniDub Hub — public preview
+
+AniDub Hub is an anime-discovery website prototype. It includes a fictional sample catalogue, search, genre filters, title details, and a watchlist saved locally in the visitor's browser.
+
+## Content and rights
+
+- This preview does not host anime episodes, licensed streams, or downloadable media.
+- Sample titles and artwork are original placeholders, not real anime listings.
+- Do not add copyrighted titles, posters, logos, audio, subtitles, video, or download links unless you have permission from the relevant rights holders.
+- Any future streaming or download feature must be separately authorized for the title, language, platform, download method, and territories.
+
+## Privacy
+
+- This prototype has no user accounts, cloud database, payments, comments, uploads, or analytics.
+- Watchlists are stored only in the visitor's local browser storage.
+- Have a parent or guardian review privacy, safety, hosting terms, and age requirements before public use.
+
+## Run locally
+
+Open `index.html` in a modern browser. No build step or dependencies are required.
+
+## Deploy to Render
+
+This is a static HTML site. Use:
+- Repository: this GitHub repository
+- Branch: `main`
+- Build command: leave empty
+- Publish directory: `.`
+
+Render will provide an `onrender.com` URL after a successful deployment. Review the current plan and terms before publishing. Keep this prototype on the free option and do not add billing details or select paid services.
+
+## Project status
+
+This is a public preview, not a registered business or licensed streaming service.
