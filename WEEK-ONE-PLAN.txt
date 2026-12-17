@@ -1,0 +1,25 @@
+ANIDUB HUB — 7-DAY PUBLIC PREVIEW PLAN
+
+DAY 1 — FILES AND FUNCTIONALITY
+Open index.html. Test search, genre filters, title details, watchlist saving, keyboard controls, and phone layout.
+
+DAY 2 — CONTENT REVIEW
+Keep the fictional sample titles and preview notice. Do not add copyrighted posters, titles, episodes, or downloads without rights-holder permission.
+
+DAY 3 — ACCESSIBILITY AND MOBILE
+Test keyboard navigation, contrast, text sizing, and the site on phone and desktop screens.
+
+DAY 4 — ADULT REVIEW
+Ask a parent or guardian to review the hosting account, public repository, platform terms, privacy, and any payment screens. Do not bypass age requirements.
+
+DAY 5 — PUBLISH A PREVIEW
+After adult review, publish the static website. Confirm the public URL works. Do not describe it as a licensed streaming service.
+
+DAY 6 — SAFE FEEDBACK
+With adult approval, ask trusted people to test browsing and share general feedback. Do not collect passwords or unnecessary personal information.
+
+DAY 7 — REVIEW
+Check broken links, confusing labels, and any unexpected data collection. Decide with the adult whether to keep the preview public, update it, or take it offline.
+
+IMPORTANT
+A public preview is not a business registration and does not grant anime distribution rights. Never stream or offer downloads without the appropriate permissions.
