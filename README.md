@@ -2,6 +2,10 @@
 
 AniDub Hub is an anime-discovery website prototype. It includes a fictional sample catalogue, search, genre filters, title details, and a watchlist saved locally in the visitor's browser.
 
+## Official viewing options
+
+The site links visitors to official provider homepages only. A link does not imply a partnership, endorsement, or guarantee that a particular title is available. Provider catalogues, audio languages, subtitles, and download rules vary by country. Visitors must check availability and age ratings directly with each provider.
+
 ## Content and rights
 
 - This preview does not host anime episodes, licensed streams, or downloadable media.
